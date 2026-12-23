@@ -4,7 +4,8 @@
 
 **Sabr, tartib va kunlik o‘sish tizimi** — a modern, multilingual (`UZ | RU | EN`), offline-first Progressive Web App (PWA) for building personal discipline through trading-chart analytics, a **Qazo** recovery engine, optional reminders with a gentle chime, Supabase cross-device sync, and a cinematic **Three.js 3D blooming tulip garden**.
 
-> **© 2026 Siddiq Karimov — All Rights Reserved.** See [LICENSE](./LICENSE).
+> **© 2026 Siddiq Karimov — All Rights Reserved.** See [LICENSE](./LICENSE).  
+> **Live App:** [intizom-qurilishi.vercel.app](https://intizom-qurilishi.vercel.app/) · **[Install as Desktop / Mobile App (PWA Guide)](INSTALL.md)**
 
 ---
 

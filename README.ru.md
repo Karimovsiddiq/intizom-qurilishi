@@ -4,7 +4,8 @@
 
 **Система терпения, порядка и ежедневного роста** — современное, мультиязычное (`UZ | RU | EN`), offline-first **Progressive Web App (PWA)** для развития личной дисциплины с аналитикой в стиле торговых графиков, механизмом восстановления **Qazo**, необязательными напоминаниями с мягким звуком, синхронизацией **Supabase** между устройствами и кинематографичным **3D-садом тюльпанов на Three.js**.
 
-> **© 2026 Siddiq Karimov — All Rights Reserved.** Подробнее: [LICENSE](./LICENSE).
+> **© 2026 Siddiq Karimov — All Rights Reserved.** Подробнее: [LICENSE](./LICENSE).  
+> **Онлайн-приложение:** [intizom-qurilishi.vercel.app](https://intizom-qurilishi.vercel.app/) · **[Инструкция по установке на ПК и телефон (PWA)](INSTALL.ru.md)**
 
 ---
 

@@ -4,7 +4,8 @@
 
 **Sabr, tartib va kunlik o‘sish tizimi** — shaxsiy intizomni shakllantirish uchun yaratilgan zamonaviy, ko‘p tilli (`UZ | RU | EN`), offline-first **Progressive Web App (PWA)**. Ilovada trading-style tahlil grafiklari, **Qazo** (qayta tiklash) mexanizmi, yumshoq ovozli ixtiyoriy eslatmalar, **Supabase** qurilmalararo sinxronizatsiyasi va kinematografik **Three.js 3D lola bog‘i** jamlangan.
 
-> **© 2026 Siddiq Karimov — All Rights Reserved.** Batafsil: [LICENSE](./LICENSE).
+> **© 2026 Siddiq Karimov — All Rights Reserved.** Batafsil: [LICENSE](./LICENSE).  
+> **Onlayn ilova:** [intizom-qurilishi.vercel.app](https://intizom-qurilishi.vercel.app/) · **[Kompyuter / telefonga o‘rnatish qo‘llanmasi (PWA)](INSTALL.uz.md)**
 
 ---
 
