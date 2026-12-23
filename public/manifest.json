@@ -1,0 +1,28 @@
+{
+  "id": "/",
+  "name": "Intizom: Qurilishi",
+  "short_name": "Intizom",
+  "description": "Personal discipline & habit tracker with trading-chart analytics, Qazo recovery engine, and 3D blooming tulip garden.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#050505",
+  "theme_color": "#050505",
+  "lang": "uz",
+  "categories": ["productivity", "lifestyle", "health"],
+  "icons": [
+    {
+      "src": "/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-maskable.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}

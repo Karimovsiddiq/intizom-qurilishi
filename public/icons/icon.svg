@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="42%" r="62%">
+      <stop offset="0%" stop-color="#2b0f16" />
+      <stop offset="55%" stop-color="#0d0709" />
+      <stop offset="100%" stop-color="#050505" />
+    </radialGradient>
+    <linearGradient id="petalCenter" x1="256" y1="90" x2="256" y2="335" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fda4af" />
+      <stop offset="45%" stop-color="#e11d48" />
+      <stop offset="100%" stop-color="#4c0519" />
+    </linearGradient>
+    <linearGradient id="petalSide" x1="170" y1="130" x2="256" y2="340" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.9" />
+      <stop offset="45%" stop-color="#be123c" />
+      <stop offset="100%" stop-color="#3b0712" />
+    </linearGradient>
+    <linearGradient id="stem" x1="256" y1="320" x2="256" y2="448" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#34d399" />
+      <stop offset="100%" stop-color="#065f46" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)" />
+  <rect x="16" y="16" width="480" height="480" rx="98" stroke="rgba(255,255,255,0.08)" stroke-width="2" />
+  <path d="M256 320V440" stroke="url(#stem)" stroke-width="14" stroke-linecap="round" />
+  <path d="M256 410C214 396 184 366 168 326C210 338 242 362 256 410Z" fill="#065f46" opacity="0.9" />
+  <path d="M256 392C298 378 328 348 344 308C302 320 270 344 256 392Z" fill="#10b981" opacity="0.72" />
+  <path d="M256 334C200 326 162 268 168 192C196 202 228 228 256 334Z" fill="url(#petalSide)" />
+  <path d="M256 334C312 326 350 268 344 192C316 202 284 228 256 334Z" fill="url(#petalSide)" />
+  <path d="M256 336C216 324 198 248 214 156C230 120 246 98 256 90C266 98 282 120 298 156C314 248 296 324 256 336Z" fill="url(#petalCenter)" />
+  <path d="M256 106C251 162 251 240 256 326" stroke="#fde68a" stroke-opacity="0.45" stroke-width="3" stroke-linecap="round" />
+</svg>

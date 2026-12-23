@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#2b0f16" />
+      <stop offset="100%" stop-color="#050505" />
+    </radialGradient>
+    <linearGradient id="petalCenter" x1="256" y1="120" x2="256" y2="330" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fda4af" />
+      <stop offset="50%" stop-color="#e11d48" />
+      <stop offset="100%" stop-color="#4c0519" />
+    </linearGradient>
+    <linearGradient id="petalSide" x1="185" y1="150" x2="256" y2="330" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.9" />
+      <stop offset="55%" stop-color="#be123c" />
+      <stop offset="100%" stop-color="#3b0712" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#bg)" />
+  <path d="M256 314V410" stroke="#10b981" stroke-width="14" stroke-linecap="round" />
+  <path d="M256 388C220 376 196 352 184 320C218 330 244 350 256 388Z" fill="#065f46" />
+  <path d="M256 374C292 362 316 338 328 306C294 316 268 336 256 374Z" fill="#10b981" opacity="0.78" />
+  <path d="M256 322C210 314 180 264 184 202C208 210 234 234 256 322Z" fill="url(#petalSide)" />
+  <path d="M256 322C302 314 332 264 328 202C304 210 278 234 256 322Z" fill="url(#petalSide)" />
+  <path d="M256 324C224 314 210 252 222 174C236 142 248 124 256 118C264 124 276 142 290 174C302 252 288 314 256 324Z" fill="url(#petalCenter)" />
+</svg>
