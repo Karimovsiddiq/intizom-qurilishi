@@ -1,3 +1,5 @@
+[English](README.md) | [O'zbekcha](README.uz.md)
+
 # Intizom: Qurilishi
 
 **Sabr, tartib va kunlik o‘sish tizimi** — a modern, multilingual (`UZ | RU | EN`), offline-first Progressive Web App (PWA) for building personal discipline through trading-chart analytics, a **Qazo** recovery engine, optional reminders with a gentle chime, Supabase cross-device sync, and a cinematic **Three.js 3D blooming tulip garden**.
