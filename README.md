@@ -1,4 +1,4 @@
-[English](README.md) | [O'zbekcha](README.uz.md)
+[English](README.md) | [O'zbekcha](README.uz.md) | [Русский](README.ru.md)
 
 # Intizom: Qurilishi
 
