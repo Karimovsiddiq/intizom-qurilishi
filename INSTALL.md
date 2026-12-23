@@ -44,7 +44,7 @@ You can install **Intizom: Qurilishi** directly from the browser as a standalone
 
 1. Open [https://intizom-qurilishi.vercel.app/](https://intizom-qurilishi.vercel.app/) in **Google Chrome**.
 2. Tap the **⋮** menu in the top-right corner.
-3. Tap **Install app** or **Add to Home screen** (Russian UI: **«Установить приложение»** or **«Добавить на главный экран»**).
+3. Tap **Install app**, **Install and create shortcut**, or **Add to Home screen** (Russian UI: **«Установить приложение»**, **«Установить и создать ярлык»**, or **«Добавить на главный экран»** — in newer versions of Chrome, **«Установить и создать ярлык»** appears between «Перейти в Режим чтения» and «Версия для ПК»).
 4. Tap **Install** / **Add** (Russian UI: **«Установить»** / **«Добавить»**).
 5. The app icon appears on your Home Screen and app drawer like a native app.
 

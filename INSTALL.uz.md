@@ -44,7 +44,7 @@
 
 1. **Google Chrome** da [https://intizom-qurilishi.vercel.app/](https://intizom-qurilishi.vercel.app/) manzilini oching.
 2. Yuqori o‘ng burchakdagi **⋮** menyusini bosing.
-3. **«Установить приложение»** (*Install app*) yoki **«Добавить на главный экран»** (*Add to Home screen*) bandini tanlang.
+3. **«Установить приложение»** (*Install app*), **«Установить и создать ярлык»** (*Install and create shortcut*) yoki **«Добавить на главный экран»** (*Add to Home screen*) bandini tanlang. *(Chrome’ning yangi versiyalarida **«Установить и создать ярлык»** bandi «Перейти в Режим чтения» va «Версия для ПК» orasida joylashgan.)*
 4. Tasdiqlash uchun **«Установить»** / **«Добавить»** tugmasini bosing.
 5. Ilova bosh ekranda oddiy dastur kabi paydo bo‘ladi.
 
